@@ -1,0 +1,12 @@
+Flask
+scikit-learn==1.6.1
+joblib
+nltk
+
+gunicorn
+Flask-Cors==4.0.0
+numpy
+bcrypt
+PyJWT
+psycopg2-binary
+gdown
