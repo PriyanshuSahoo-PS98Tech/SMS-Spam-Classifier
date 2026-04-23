@@ -31,7 +31,7 @@
 - [Environment Variables Setup](#-environment-variables-setup)
 - [Sample Test Messages](#-sample-test-messages)
 - [How It Works](#️-how-it-works)
-- [Authors](#-authors)
+- [Authors](https://github.com/PriyanshuSahoo-PS98Tech/SMS-Spam-Classifier#%E2%80%8D-authors)
 - [Android Version](#-android-version)
 - [License](#-license)
 
