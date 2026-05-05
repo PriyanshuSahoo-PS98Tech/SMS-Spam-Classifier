@@ -57,8 +57,10 @@ The system is deployed on a cloud platform and provides a **scalable, secure, an
 
 ### 🔑 Login Credentials
 
-- **Username**: `VPsPs`  
+- **Username**: `VPsPs`
 - **Password**: `Hello@1234`
+
+> ⚠️ **Note:** The free PostgreSQL database trial (30 days) has expired. Registration is currently disabled. Use the credentials above to sign in. To re-enable registration, connect your own PostgreSQL instance on Render.
 
 ---
 
