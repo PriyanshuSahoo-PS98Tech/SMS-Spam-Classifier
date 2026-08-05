@@ -55,6 +55,12 @@ The system is deployed on a cloud platform and provides a **scalable, secure, an
 
 🔗 **[https://vpsps-projects-spam-sms-classifier-web.onrender.com/](https://vpsps-projects-spam-sms-classifier-web.onrender.com/)**
 
+[![Render Free Tier](https://img.shields.io/badge/Hosting-Render%20Free%20Tier-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://render.com/)
+
+> ⏳ **Note:** This app is hosted on Render's **free tier**, which spins down after periods of inactivity. 
+> The first request after idle time may take **30–60 seconds** to load while the server wakes up. 
+> Please be patient — if the site doesn't open right away, wait a moment and refresh! 🙏
+
 ### 🔑 Login Credentials
 
 - **Username**: `VPsPs`
